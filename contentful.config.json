@@ -1,0 +1,10 @@
+{
+  "appId": "omni-channel-preview",
+  "name": "Omni-Channel Preview",
+  "src": "http://localhost:3000",
+  "locations": [
+    {
+      "location": "entry-editor"
+    }
+  ]
+}

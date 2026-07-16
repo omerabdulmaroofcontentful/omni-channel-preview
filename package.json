@@ -1,0 +1,29 @@
+{
+  "name": "omni-channel-preview",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@contentful/app-sdk": "^4.63.1",
+    "@contentful/default-field-editors": "^4.2.1",
+    "@contentful/f36-components": "^6.13.0",
+    "@contentful/f36-tokens": "^6.0.0",
+    "@contentful/react-apps-toolkit": "^2.0.1",
+    "@contentful/rich-text-react-renderer": "^16.2.1",
+    "@contentful/rich-text-types": "^16.8.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "@vitejs/plugin-react": "^4.3.1",
+    "contentful-migration": "^4.10.0",
+    "typescript": "^5.5.3",
+    "vite": "^5.3.4"
+  }
+}
